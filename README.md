@@ -2,6 +2,8 @@
 
 An augmented-reality digital business card for Natthasath Saksupanara. Scan the QR code on the printed card, point the phone camera at either side of the card, and a 3D mascot appears standing on it. It runs in the mobile browser, so there is no app to install.
 
+![AR Business Card](images/banner.svg)
+
 ### 💎 About
 
 The site is a static bundle hosted on Vercel at [business-card.codeinsane.dev](https://business-card.codeinsane.dev).
